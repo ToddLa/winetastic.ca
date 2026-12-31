@@ -11,7 +11,7 @@ nonav: true
 
 We look forward to seeing you on March 6th, 2027! Check back here for a list of products being poured at the event.
 
-To purchase tickets, visit https://www.showpass.com/o/whistler-blackcomb-foundation/
+To purchase tickets, visit (showpass)[https://www.showpass.com/o/whistler-blackcomb-foundation/]
 
 Interested in being a vendor? Contact [jkerrigan@whistlerblackcombfoundation.com](mailto:jkerrigan@whistlerblackcombfoundation.com)
 
