@@ -1,19 +1,21 @@
 ---
 title: Home
 order: 1
+hide: true
+nonav: true
 ---
 
-<!--
 <a href="https://whistlerblackcombfoundation.com">
 <img style="max-height:6em; display:block; margin:auto;" src="images/wbf-logo.png">
 </a>
 
-We look forward to seeing you on March 6th, 2026! Check back here for a list of products being poured at the event.
+We look forward to seeing you on March 6th, 2027! Check back here for a list of products being poured at the event.
 
-Tickets on sale early December. Visit [whistlerblackcombfoundation.com](https://whistlerblackcombfoundation.com)
+To purchase tickets, visit https://www.showpass.com/o/whistler-blackcomb-foundation/
 
 Interested in being a vendor? Contact [jkerrigan@whistlerblackcombfoundation.com](mailto:jkerrigan@whistlerblackcombfoundation.com)
--->
+
+<!--
 
 # WELCOME TO THE 2026 WHISTLER WINETASTIC
 
@@ -54,3 +56,4 @@ The Whistler Blackcomb Foundation would like to sincerely thank the Corporate Sp
 </div>
 
 And a huge thank you to all of the attendees of this evening’s event. The Sea to Sky Community is lucky to have you in it!
+-->
